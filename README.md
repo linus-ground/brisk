@@ -49,7 +49,7 @@ Text inside the widget follows the language selected in Brisk. The widget names 
 
 ## License
 
-Brisk is distributed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). It may be used and shared freely for noncommercial purposes, such as personal use, study, research, and use by noncommercial organizations. Commercial use is not permitted.
+Brisk is distributed under the [PolyForm Perimeter License 1.0.0](LICENSE.md). You may use and share it for any purpose, including commercial use, except to provide others with a product that competes with Brisk.
 
 Third-party components and their licenses are listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
