@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Brisk 0.9.7</title>
+      <pubDate>Sun, 29 Nov 2026 16:53:10 GMT</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>0.9.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Brisk is now distributed under the PolyForm Perimeter License 1.0.0. You may use Brisk for any purpose, including commercial use, except to provide others with a product that competes with Brisk. Earlier versions keep the license they were released with.</li><li>The General tab in Settings now has an About section with the license, a link to the website, the data location, and a Quit Brisk button.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.7/Brisk-0.9.7.dmg" length="2580761" type="application/octet-stream" sparkle:edSignature="GejsSRhV2Kr++fDwfQgaAGWUv1mu7bujQHeE8BSr9tYjWSISM8nsZs1TDs86OGhMl4WQI6nrjLbYhWQp1RvNAQ=="/>
+    </item>
+    <item>
       <title>Brisk 0.9.6</title>
       <pubDate>Thu, 26 Nov 2026 03:31:04 GMT</pubDate>
       <sparkle:version>44</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Keyword rules: in Settings &gt; Rules, set a keyword and choose what happens when a new article&#x27;s title (or title and content) contains it — mark it as read, star it, or get a notification even if the subscription&#x27;s notifications are off. Rules can apply to all subscriptions or just one, and can also be applied to articles you already have.</li><li>Reading settings: in Settings &gt; Reading, choose the font, text size, line spacing, and text width for articles. You can also use View &gt; Bigger Text (⌘+), Smaller Text (⌘−), and Default Text Size (⌘0). Changes apply instantly without losing your place.</li><li>Export starred articles to a single HTML or Markdown file from the File menu. Useful as a backup, since older articles can disappear from feeds.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.8.0/Brisk-0.8.0.dmg" length="2411759" type="application/octet-stream" sparkle:edSignature="0f38Un/bbwoXvVSL1vJcd4ut7bBnvuyOG6juTL5sxHcnMjgvbAQWMKvH09/rLJlG9wEgSMp6q8Yc0+yyi+gMAQ=="/>
-    </item>
-    <item>
-      <title>Brisk 0.7.2</title>
-      <pubDate>Fri, 20 Nov 2026 09:33:51 GMT</pubDate>
-      <sparkle:version>35</sparkle:version>
-      <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Changing the default refresh interval in Settings &gt; Refresh now takes effect right away. Previously, the new interval only applied after each subscription&#x27;s next scheduled refresh, so shortening it from 15 to 5 minutes could still wait up to 15 minutes.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.7.2/Brisk-0.7.2.dmg" length="2382848" type="application/octet-stream" sparkle:edSignature="9dC2PDQ9xv7oL3pFc/fuT4k7dBuYeBEXJQIL/kY77DPsuxRUwW2oq9BgbsoKZ9ovtIZTo7VginRD6AH3toxzDA=="/>
     </item>
   </channel>
 </rss>
