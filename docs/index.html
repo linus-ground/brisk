@@ -77,6 +77,21 @@
      After opening Brisk once, right-click the desktop, choose <strong>Edit Widgets</strong>, and search for Brisk.
      To choose a folder or feed, right-click the widget and choose <strong>Edit Widget</strong>.</p>
 
+  <h2 id="ai-tools">AI tools (MCP)</h2>
+  <p>Brisk includes a read-only <a href="https://modelcontextprotocol.io">MCP</a> server, so an AI tool on your Mac that supports MCP,
+     such as Claude Code, can read the articles Brisk has collected and summarize them for you.
+     Ask for things like <em>&ldquo;Summarize the last 24 hours of my tech folder by topic&rdquo;</em> or
+     <em>&ldquo;Find this week&rsquo;s articles about security vulnerabilities, with links&rdquo;</em>.</p>
+  <ul>
+    <li><strong>Off by default.</strong> Turn it on in <strong>Settings &gt; AI Tools</strong>, then copy the command or the JSON settings shown there into your AI tool.</li>
+    <li><strong>You choose what is shared:</strong> all subscriptions or only chosen folders, and limits on how many articles, how far back, and how much text.</li>
+    <li><strong>Read-only and local.</strong> The server cannot change anything in Brisk and has no network access. What the AI tool does with the text it reads is up to that tool.
+        While the switch is on, any program on this Mac that runs the server can read the shared articles, so turn it off when you are not using it.</li>
+    <li><strong>Four tools:</strong> <code>list_sources</code> (folders, subscriptions, collected lists), <code>recent_articles</code> (by period, source, and keywords),
+        <code>search_articles</code>, and <code>get_article</code> (the text of one article).</li>
+  </ul>
+  <p>Setup steps, examples, and troubleshooting: <a href="ai-tools.html">Use Brisk with AI tools</a>.</p>
+
   <h2>Features</h2>
   <ul>
     <li>Folders and subscriptions with drag-and-drop organization; unread and starred lists</li>
