@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Brisk 1.0.3</title>
+      <pubDate>Thu, 10 Dec 2026 15:29:48 GMT</pubDate>
+      <sparkle:version>53</sparkle:version>
+      <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Settings &gt; AI Tools now says plainly that while the switch is on, any program on this Mac that runs Brisk&#x27;s MCP helper can read the shared articles, not only AI tools, and that you should turn it off when you are not using it.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v1.0.3/Brisk-1.0.3.dmg" length="2680705" type="application/octet-stream" sparkle:edSignature="2gYerjwWOiWJpdOTfaumWkrkOTi61JxAhlgMegbPtDqHo3DL8PV1yK/Q3uuVx0gjYdBxfkbvJhMjYVmJd5gKCQ=="/>
+    </item>
+    <item>
       <title>Brisk 1.0.2</title>
       <pubDate>Thu, 10 Dec 2026 15:15:16 GMT</pubDate>
       <sparkle:version>52</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Notifications for collected lists now work the same way as for subscriptions. Select a collected list and use the bell button above the article list, or turn on &quot;Notify about new articles&quot; when editing the rule (the same wording as for subscriptions). The extra right-click menu item has been removed, matching subscriptions. Lists with notifications on still show a small bell in the sidebar.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.6/Brisk-0.9.6.dmg" length="2576273" type="application/octet-stream" sparkle:edSignature="WJcv/KkSmgrnmxYnmunRJ0TvzXYhOiu/OfSUocVJL0rRMtwLlNHdBqlpQaeqZLOEpJW92YxcItPQRNwwvJxFBg=="/>
-    </item>
-    <item>
-      <title>Brisk 0.9.5</title>
-      <pubDate>Thu, 26 Nov 2026 03:14:14 GMT</pubDate>
-      <sparkle:version>43</sparkle:version>
-      <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Notifications are now a switch on each rule instead of a separate &quot;Notify&quot; action. Turn on &quot;Notify About New Articles&quot; in any rule (except rules that mark articles as read) to be notified about new matches, even when the subscription&#x27;s own notifications are off. Subscription notification settings are unchanged.</li><li>Notifications for a collected list look like subscription notifications: the title is the list&#x27;s name, several new articles are grouped as &quot;N new&quot;, and clicking opens that list with the article selected. Lists with notifications on show a small bell in the sidebar, and you can switch it from the list&#x27;s right-click menu.</li><li>Existing &quot;Notify&quot; rules are converted to &quot;Collect in List&quot; rules with notifications on, so they now also appear as lists in the sidebar.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.5/Brisk-0.9.5.dmg" length="2575197" type="application/octet-stream" sparkle:edSignature="F8TjJci1EBSeEq/gY2sb3r/J+24w6gi2RgguQ5MgpiNkxr/5ZMdMIuVStAii4a/X8iS2QYJmafE/qf3/9lR6Dw=="/>
     </item>
   </channel>
 </rss>
