@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Brisk 1.0.2</title>
+      <pubDate>Thu, 10 Dec 2026 15:15:16 GMT</pubDate>
+      <sparkle:version>52</sparkle:version>
+      <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>AI tools can now continue a long article list. When more articles match than one request returns, the result says how many remain and which offset to pass to get the next batch.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v1.0.2/Brisk-1.0.2.dmg" length="2681545" type="application/octet-stream" sparkle:edSignature="Q12DdAjqygZWjyLlKjQZbgJhIqywEKAzheiX5vTJZvRRdUABIhTBPXquBt+s22U9vL2XjqdwLmH2N3IV6/rmDA=="/>
+    </item>
+    <item>
       <title>Brisk 1.0.1</title>
       <pubDate>Thu, 10 Dec 2026 14:57:10 GMT</pubDate>
       <sparkle:version>51</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Notifications are now a switch on each rule instead of a separate &quot;Notify&quot; action. Turn on &quot;Notify About New Articles&quot; in any rule (except rules that mark articles as read) to be notified about new matches, even when the subscription&#x27;s own notifications are off. Subscription notification settings are unchanged.</li><li>Notifications for a collected list look like subscription notifications: the title is the list&#x27;s name, several new articles are grouped as &quot;N new&quot;, and clicking opens that list with the article selected. Lists with notifications on show a small bell in the sidebar, and you can switch it from the list&#x27;s right-click menu.</li><li>Existing &quot;Notify&quot; rules are converted to &quot;Collect in List&quot; rules with notifications on, so they now also appear as lists in the sidebar.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.5/Brisk-0.9.5.dmg" length="2575197" type="application/octet-stream" sparkle:edSignature="F8TjJci1EBSeEq/gY2sb3r/J+24w6gi2RgguQ5MgpiNkxr/5ZMdMIuVStAii4a/X8iS2QYJmafE/qf3/9lR6Dw=="/>
-    </item>
-    <item>
-      <title>Brisk 0.9.4</title>
-      <pubDate>Tue, 24 Nov 2026 05:01:34 GMT</pubDate>
-      <sparkle:version>42</sparkle:version>
-      <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>The article list now starts at the top whenever you switch to another list in the sidebar (or change Hide Read, the sort order, or the search). Previously it could stay partway down where you&#x27;d scrolled in the previous list. Opening an article from a notification or widget still scrolls to that article.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.4/Brisk-0.9.4.dmg" length="2568813" type="application/octet-stream" sparkle:edSignature="bCW//iCYX3I2LpVJgqgSePgX6Tdpbv+Lx4byqcSRM0bKyc8E/gJRgKTzc3lb3JJuKh+/MHRvkHtqXi7uyAKeBQ=="/>
     </item>
   </channel>
 </rss>
