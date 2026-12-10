@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Brisk 1.0.1</title>
+      <pubDate>Thu, 10 Dec 2026 14:57:10 GMT</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Fixed: when an AI tool passed the number 0 or 1 to the MCP server, the value was ignored and the default was used. For example, asking for titles only (snippet_chars 0) still returned text, a limit of 1 returned 30 articles, and the article with id 1 could not be opened.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v1.0.1/Brisk-1.0.1.dmg" length="2680933" type="application/octet-stream" sparkle:edSignature="3CtUpy3E6cStKPm+QiX2IIDWzwoGkEDH1a4ONl6W+G1PbbSnvebSb9wjOvVLYzieSbARGd2sPoDsdFRVFJb4Bw=="/>
+    </item>
+    <item>
       <title>Brisk 1.0.0</title>
       <pubDate>Thu, 10 Dec 2026 14:47:43 GMT</pubDate>
       <sparkle:version>50</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>The article list now starts at the top whenever you switch to another list in the sidebar (or change Hide Read, the sort order, or the search). Previously it could stay partway down where you&#x27;d scrolled in the previous list. Opening an article from a notification or widget still scrolls to that article.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.4/Brisk-0.9.4.dmg" length="2568813" type="application/octet-stream" sparkle:edSignature="bCW//iCYX3I2LpVJgqgSePgX6Tdpbv+Lx4byqcSRM0bKyc8E/gJRgKTzc3lb3JJuKh+/MHRvkHtqXi7uyAKeBQ=="/>
-    </item>
-    <item>
-      <title>Brisk 0.9.3</title>
-      <pubDate>Mon, 23 Nov 2026 08:59:43 GMT</pubDate>
-      <sparkle:version>41</sparkle:version>
-      <sparkle:shortVersionString>0.9.3</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>A rule can now cover several folders and subscriptions at once, such as a Tech folder and a news folder. Click the Scope button in the rule editor and check the ones you want; leave everything unchecked for all subscriptions. A rule matches articles from any of the selected places.</li><li>To start a rule for several sources, ⌘-click them in the sidebar, then right-click and choose &quot;Add Rule for N Selected…&quot;.</li><li>Existing rules keep their scope. Deleting a folder or subscription removes it from a rule&#x27;s scope; a rule whose scope becomes empty is deleted rather than widened to all subscriptions.</li><li>Fixed: right-clicking one of several items selected in the sidebar now shows the menu for the whole selection (mark all as read, refresh, move to folder, add rule) instead of just the clicked item.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.3/Brisk-0.9.3.dmg" length="2564245" type="application/octet-stream" sparkle:edSignature="hqXGrzI1ISV8lprzPeeNIx+2prLzSdf2tygWtWOQdH6EIm7u718IeuCcILg1YLSsiORlaSyc6MF40UGNvRtODQ=="/>
     </item>
   </channel>
 </rss>
