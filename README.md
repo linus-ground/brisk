@@ -25,6 +25,10 @@ Brisk checks for updates once a day using [Sparkle](https://sparkle-project.org)
 
 Subscriptions, read status, and settings are preserved across updates.
 
+## AI tools (MCP)
+
+Brisk includes a read-only MCP server so Claude, LM Studio, Cursor and other MCP clients can read the articles Brisk has collected. It is off by default; turn it on in **Settings > AI Tools**. See [Use Brisk with AI tools](https://linus-ground.github.io/brisk/ai-tools.html).
+
 ## Widgets
 
 Brisk provides two desktop widgets.
