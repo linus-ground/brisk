@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Brisk 0.9.10</title>
+      <pubDate>Thu, 10 Dec 2026 13:38:14 GMT</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>0.9.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Single-key shortcuts now work only in the main window. Pressing Shift+A in the Settings window no longer marks the current list as read.</li><li>Articles from the same subscription are grouped as duplicates only when both the link and the title match. Subscriptions whose items all share one link (podcasts, changelogs, status pages) no longer have new items arrive already marked as read. Articles grouped this way before are separated after updating.</li><li>Safer article view: embedded frames are limited to known video and audio players, links open only web and mail addresses, and an article can no longer redirect the reading pane to another page or open a new window without a click.</li><li>Clean-up of old articles runs in the background, and marking read or starring no longer waits for a refresh in progress.</li><li>Fixed: pressing Space repeatedly could skip an article.</li><li>Fixed: the first article opened from a subscription set to always translate stayed on &quot;Translating&quot;.</li><li>Fixed: importing an OPML file with attributes that differ only by case could quit the app.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.10/Brisk-0.9.10.dmg" length="2588809" type="application/octet-stream" sparkle:edSignature="NCiVysXepLhWTHQ28cwBlu+xCujUqfs8AYcqHsAVmKJHrwdfVAC2J/J3N01DgT/fCACNjeTT7jQHvcsfpiSkCA=="/>
+    </item>
+    <item>
       <title>Brisk 0.9.9</title>
       <pubDate>Wed, 09 Dec 2026 03:23:56 GMT</pubDate>
       <sparkle:version>47</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Keyword rules now have three word fields: &quot;All of&quot; (every word must appear), &quot;Any of&quot; (at least one must appear), and &quot;None of&quot; (excluded if any appears). For example, All of &quot;Apple&quot;, Any of &quot;MacBook iPhone&quot;, None of &quot;ad&quot; matches articles about Apple&#x27;s MacBook or iPhone that aren&#x27;t ads.</li><li>Add a rule straight from the sidebar: right-click a folder or subscription and choose &quot;Add Rule for This Folder…&quot; or &quot;Add Rule for This Subscription…&quot; to start with that scope, or use &quot;Add Rule…&quot; in the right-click menu or the + button.</li><li>Rules can now be edited. Click the pencil (or double-click a rule) in Settings &gt; Rules, or choose &quot;Edit Rule…&quot; on a collected list in the sidebar.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.1/Brisk-0.9.1.dmg" length="2531181" type="application/octet-stream" sparkle:edSignature="8utS6B9J//vTmvZPgP4JWdSYY5v14UGt1Zv5ZNvwBO+VZS7z4hYiGZakzJo092UwRcWfLyqchyv83fCpgypoBA=="/>
-    </item>
-    <item>
-      <title>Brisk 0.9.0</title>
-      <pubDate>Mon, 23 Nov 2026 07:44:25 GMT</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Duplicate articles are grouped. When the same article arrives from several subscriptions (the same link, or the same title from another subscription within two days), the list shows it once with &quot;+N more&quot;. Reading one marks the copies as read, a copy of an article you&#x27;ve already read arrives as read, and you won&#x27;t be notified about it again. The article header lists the other subscriptions it came from. You can turn this off in Settings &gt; List.</li><li>Keyword rules can collect articles into a list. Choose &quot;Collect in List&quot; in Settings &gt; Rules and the list appears under Smart Lists in the sidebar, like Today, with its unread count. It includes existing articles right away. Rules can now also be limited to a single folder.</li><li>New articles no longer make you lose your place. If new articles arrive above while you&#x27;re scrolled down, the list stays where you were and a &quot;N New&quot; button appears; click it to jump to the top. Home and End scroll the list to the top or bottom, ⌘↑ and ⌘↓ select the first or last article, and clicking the selected sidebar item again scrolls back to the top.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.0/Brisk-0.9.0.dmg" length="2523757" type="application/octet-stream" sparkle:edSignature="7j5D9P9+WiuhXV7rUIH181kWCqMdKhSLlR1lfmcSQUWta4jiv9tTd1GKNUctbj6BlCc4bx/V2VQ8m1XaZrfRBQ=="/>
     </item>
   </channel>
 </rss>
