@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Use Brisk with AI tools (MCP)</title>
+<meta name="description" content="Let Claude, LM Studio, Cursor and other MCP clients read the articles in Brisk.">
+<style>
+  :root { --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#0a66d8; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161617; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#3d8bfd; --accent-fg:#fff; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 72px 20px 56px; }
+  img.icon { width: 96px; height: 96px; }
+  h1 { font-size: 34px; margin: 12px 0 4px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .btn { display:inline-block; background:var(--accent); color:var(--accent-fg); text-decoration:none;
+         padding: 11px 22px; border-radius: 10px; font-weight: 600; }
+  .req { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 18px; margin: 44px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ol, ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 48px; }
+  .shot { width: min(960px, calc(100vw - 40px)); margin: 36px 0 0 50%; transform: translateX(-50%); }
+  .shot img, figure img { display: block; width: 100%; height: auto; border-radius: 12px;
+         box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 12px 40px rgba(0,0,0,.14); }
+  figure { margin: 20px 0 28px; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  pre { background: color-mix(in srgb, var(--fg) 6%, transparent); padding: 12px 14px; border-radius: 10px; overflow-x: auto; font-size: 13px; line-height: 1.5; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 10px 6px 0; border-bottom: 1px solid var(--line); }
+  h3 { font-size: 16px; margin: 22px 0 6px; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="./">← Brisk</a></p>
+  <h1>Use Brisk with AI tools</h1>
+  <p class="lead">Brisk 1.0 includes an MCP server, so Claude, LM Studio, Cursor and other tools that support the
+     Model Context Protocol can read the articles Brisk has collected, for example to summarize a folder or write a daily report.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li><strong>Read-only.</strong> AI tools can list your subscriptions and read stored articles. Nothing is marked as read, starred, added or removed.</li>
+    <li><strong>Local.</strong> The server is a small program inside the app, <code>brisk-mcp</code>, that the AI tool starts when it needs it.
+        It opens no network port and has no network access. It works while Brisk is closed, but only Brisk fetches new articles.</li>
+    <li><strong>Off by default.</strong> Until you turn it on, the server answers every request with a notice that access is off.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>When access is on, the AI tool you connect can read your subscription list and the text of your articles.
+     If that tool uses a cloud model, what it reads is sent to that service. With a local model (for example in LM Studio) it stays on your Mac.
+     You can limit access to chosen folders and cap how much one request returns.</p>
+
+  <h2>Turn it on</h2>
+  <ol>
+    <li>Open <strong>Brisk &gt; Settings &gt; AI Tools</strong>.</li>
+    <li>Turn on <strong>Let AI tools read Brisk articles</strong>.</li>
+    <li>Optionally choose <strong>Selected folders only</strong>, and set the amount per request.</li>
+    <li>Use <strong>Copy Claude Code Command</strong> or <strong>Copy Config JSON</strong>, then follow the steps for your tool below.</li>
+  </ol>
+
+  <h2>Connect your tool</h2>
+  <p>The command is the same everywhere. If Brisk is in the Applications folder:</p>
+  <pre>/Applications/Brisk.app/Contents/Helpers/brisk-mcp</pre>
+  <p>It takes no arguments and needs no environment variables. Menu names below can differ between versions; if they do, look for “MCP servers” in the tool's settings.</p>
+
+  <h3>Claude Code</h3>
+  <pre>claude mcp add --scope user brisk -- "/Applications/Brisk.app/Contents/Helpers/brisk-mcp"</pre>
+
+  <h3>Claude Desktop, LM Studio, Cursor</h3>
+  <p>Add Brisk to the tool's MCP config file. If the file already has <code>mcpServers</code>, add only the <code>"brisk"</code> entry.</p>
+  <pre>{
+  "mcpServers": {
+    "brisk": {
+      "command": "/Applications/Brisk.app/Contents/Helpers/brisk-mcp",
+      "args": []
+    }
+  }
+}</pre>
+  <table>
+    <tr><th>Tool</th><th>Where</th></tr>
+    <tr><td>Claude Desktop</td><td>Settings &gt; Developer &gt; Edit Config (<code>claude_desktop_config.json</code>), then restart Claude</td></tr>
+    <tr><td>LM Studio</td><td>Program tab &gt; Install &gt; Edit <code>mcp.json</code> (version 0.3.17 or later)</td></tr>
+    <tr><td>Cursor</td><td><code>~/.cursor/mcp.json</code>, or Settings &gt; MCP</td></tr>
+  </table>
+
+  <h3>VS Code</h3>
+  <p>VS Code uses <code>servers</code> instead of <code>mcpServers</code>, in <code>.vscode/mcp.json</code> or your user MCP configuration:</p>
+  <pre>{
+  "servers": {
+    "brisk": {
+      "type": "stdio",
+      "command": "/Applications/Brisk.app/Contents/Helpers/brisk-mcp"
+    }
+  }
+}</pre>
+
+  <h2>Tools</h2>
+  <table>
+    <tr><th>Tool</th><th>What it returns</th></tr>
+    <tr><td><code>list_sources</code></td><td>Folders, subscriptions and collections (keyword-rule lists) with ids and unread counts</td></tr>
+    <tr><td><code>recent_articles</code></td><td>Articles from a period (default: the last 24 hours): title, source, time, link and the beginning of the text</td></tr>
+    <tr><td><code>search_articles</code></td><td>Stored articles that contain every word of a query</td></tr>
+    <tr><td><code>get_article</code></td><td>One article as plain text: the full text if Brisk has fetched it, otherwise what the feed provided</td></tr>
+  </table>
+  <p>The two list tools take the same filters, and Brisk does the filtering, so a model with a small context window does not have to read everything:</p>
+  <table>
+    <tr><th>Input</th><th>Meaning</th></tr>
+    <tr><td><code>sources</code></td><td>Folder, subscription or collection names, or ids from <code>list_sources</code></td></tr>
+    <tr><td><code>hours</code>, <code>since</code>, <code>until</code></td><td>The period: the last N hours, or ISO 8601 dates</td></tr>
+    <tr><td><code>keywords</code>, <code>match</code></td><td>Words to look for; <code>any</code> (default) or <code>all</code>. Matching is literal, so pass synonyms separately (<code>recent_articles</code> only)</td></tr>
+    <tr><td><code>unread_only</code>, <code>starred_only</code></td><td>Filter by state</td></tr>
+    <tr><td><code>limit</code>, <code>snippet_chars</code>, <code>order</code></td><td>How many (default 30, at most 200), how much text each (default 300 characters), newest or oldest first</td></tr>
+  </table>
+  <p>When “Group duplicate articles” is on in Brisk, the same story from several subscriptions is returned once.</p>
+
+  <h2>Things to ask</h2>
+  <ul>
+    <li>“Summarize the AI-related articles from my Technology folder over the last three days.”</li>
+    <li>“From yesterday's unread articles in Brisk, give me the five that matter most, with links.”</li>
+    <li>“Group this week's articles in my Swift collection by topic.”</li>
+  </ul>
+  <p>For a scheduled report, use the scheduling feature of your AI tool (or a script that calls a local model) with a prompt like the ones above. Brisk only provides the articles.</p>
+
+  <h2>If it does not work</h2>
+  <ul>
+    <li><strong>“Access to Brisk articles is turned off”</strong>: turn the setting on in Brisk &gt; Settings &gt; AI Tools.</li>
+    <li><strong>The tool cannot start the server</strong>: check the path. If you moved Brisk out of Applications, copy the command again from Settings.</li>
+    <li><strong>No recent articles</strong>: Brisk has to run to fetch new articles. The default period is the last 24 hours; ask for a longer one.</li>
+    <li>To check the server by itself, run <code>/Applications/Brisk.app/Contents/Helpers/brisk-mcp --version</code> in Terminal.</li>
+  </ul>
+
+  <footer><a href="./">Brisk</a> · <a href="https://github.com/linus-ground/brisk/releases">All releases</a></footer>
+</main>
+</body>
+</html>
