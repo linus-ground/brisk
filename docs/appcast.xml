@@ -7,6 +7,16 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Brisk 0.9.11</title>
+      <pubDate>Thu, 10 Dec 2026 14:12:01 GMT</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.9.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Feed requests no longer accept or send cookies, so a feed server can&#x27;t recognize you between refreshes.</li><li>Downloads are cut off while in progress once they pass a size limit, instead of being checked afterwards.</li><li>A server&#x27;s &quot;retry later&quot; answer is honored for at most one day.</li><li>Feeds whose address starts with http:// are fetched over https; if the site has no https, Brisk says so.</li><li>Feeds that state their text encoding only in the HTTP header (for example EUC-KR) are read correctly.</li><li>A feed that is cut off in the middle is fetched again next time instead of being treated as unchanged.</li><li>Entries that share one link and have no ID are now kept as separate articles.</li><li>Articles you removed no longer come back after a year if the feed still lists them.</li><li>A duplicate article now notifies you when the copy that arrived first belonged to a feed with notifications off.</li><li>Mark All as Read also marks the same article in other feeds, including in the Unread list and while searching.</li><li>Editing a feed no longer resets its refresh state.</li><li>Pressing T while the full text is loading translates the full text once it arrives.</li><li>The article view redraws itself if its web content process quits.</li><li>Read articles are now kept for 3 months by default instead of 1 month. If you never changed this setting, it changes for you too (Settings &gt; Retention).</li><li>Faster lists with many articles (new indexes), and less work at launch.</li><li>The DMG now includes Third-Party Notices, and Settings &gt; General links to them.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.11/Brisk-0.9.11.dmg" length="2604393" type="application/octet-stream" sparkle:edSignature="a8ZHIfmPa2UtZK2+fX9DrbBBNb5tgq97EihRKrU75oVGSGIoYtzkcSVc8dyB9nm2TG/aHUoC6lD8dULrFgIwDw=="/>
+    </item>
+    <item>
       <title>Brisk 0.9.10</title>
       <pubDate>Thu, 10 Dec 2026 13:38:14 GMT</pubDate>
       <sparkle:version>48</sparkle:version>
@@ -95,16 +105,6 @@
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
       <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Rule words are now entered as chips. Type a word and press Space, comma, or Return to turn it into a chip; select a chip and press Delete to remove it. This fixes typing in the rule word fields, where Space didn&#x27;t work with Korean input and only a couple of characters could be entered.</li><li>Every rule can have a name, set when you create it. The name appears in Settings &gt; Rules and, for &quot;Collect in List&quot; rules, in the sidebar. Leave it empty to show the rule&#x27;s words as before.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.2/Brisk-0.9.2.dmg" length="2552219" type="application/octet-stream" sparkle:edSignature="bZwqzAF3LCyZpDy/cTDP2M64fO5jNNeDuqq/Xr+Xw/8Z1SDOjoLLy/Hjm5fONpHRVUktblixnUzrwmrQttzkBg=="/>
-    </item>
-    <item>
-      <title>Brisk 0.9.1</title>
-      <pubDate>Mon, 23 Nov 2026 08:04:18 GMT</pubDate>
-      <sparkle:version>39</sparkle:version>
-      <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <description><![CDATA[<p>Requires a Mac with Apple silicon (M1 or later) and macOS 14 or later.</p><ul><li>Keyword rules now have three word fields: &quot;All of&quot; (every word must appear), &quot;Any of&quot; (at least one must appear), and &quot;None of&quot; (excluded if any appears). For example, All of &quot;Apple&quot;, Any of &quot;MacBook iPhone&quot;, None of &quot;ad&quot; matches articles about Apple&#x27;s MacBook or iPhone that aren&#x27;t ads.</li><li>Add a rule straight from the sidebar: right-click a folder or subscription and choose &quot;Add Rule for This Folder…&quot; or &quot;Add Rule for This Subscription…&quot; to start with that scope, or use &quot;Add Rule…&quot; in the right-click menu or the + button.</li><li>Rules can now be edited. Click the pencil (or double-click a rule) in Settings &gt; Rules, or choose &quot;Edit Rule…&quot; on a collected list in the sidebar.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/brisk/releases/download/v0.9.1/Brisk-0.9.1.dmg" length="2531181" type="application/octet-stream" sparkle:edSignature="8utS6B9J//vTmvZPgP4JWdSYY5v14UGt1Zv5ZNvwBO+VZS7z4hYiGZakzJo092UwRcWfLyqchyv83fCpgypoBA=="/>
     </item>
   </channel>
 </rss>
